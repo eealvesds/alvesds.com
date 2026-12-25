@@ -27,6 +27,27 @@
   <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
 
+  <style>
+    body { padding-bottom: 72px; }
+    #hero { background: linear-gradient(135deg, #061a33 0%, #0a2a52 55%, #14509e 100%); }
+    .hero-actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn-pill { display: inline-block; padding: 12px 26px; border-radius: 999px; font-weight: 700; font-size: 16px; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease; }
+    .btn-pill:hover { transform: translateY(-2px); text-decoration: none; }
+    .btn-call { background: #ffc107; color: #061a33; box-shadow: 0 6px 18px rgba(255,193,7,.35); }
+    .btn-call:hover { color: #061a33; }
+    .btn-outline-light-pill { background: rgba(255,255,255,.12); color: #fff; border: 2px solid rgba(255,255,255,.85); }
+    .btn-outline-light-pill:hover { color: #fff; background: rgba(255,255,255,.22); }
+    .hero-note { margin-top: 18px; color: #dbeafe; font-size: 15px; }
+    .services .icon-box { background: #fff; border-radius: 16px; padding: 28px 22px; box-shadow: 0 8px 24px rgba(6,26,51,.10); height: 100%; }
+    .btn-book-text { display: inline-block; margin-top: 14px; padding: 9px 20px; border-radius: 999px; background: #0a2a52; color: #fff; font-weight: 700; text-decoration: none; }
+    .btn-book-text:hover { background: #14509e; color: #fff; text-decoration: none; }
+    .sticky-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 9999; display: flex; background: #061a33; box-shadow: 0 -4px 18px rgba(0,0,0,.25); }
+    .sticky-bar a { flex: 1; text-align: center; padding: 14px 4px; color: #fff; font-weight: 700; font-size: 15px; text-decoration: none; }
+    .sticky-bar a i { display: block; font-size: 19px; margin-bottom: 2px; }
+    .sticky-bar a.sticky-call { background: #ffc107; color: #061a33; }
+    .sticky-bar a:hover { text-decoration: none; opacity: .92; }
+    .back-to-top { bottom: 86px; }
+  </style>
 </head>
 
 <body>
@@ -63,6 +84,12 @@
       <h1>Alves Driving School</h1>
       <p>I'm <span class="typed" data-typed-items="Beginner Driving Lessons, Defensive Driving Courses, Road Test Preparation"></span></p>
       <p>Lessons in English, Spanish, Portuguese, and Cape Verdean Creole. Book by call, text, or in person.</p>
+      <div class="hero-actions">
+        <a class="btn-pill btn-call" href="tel:+15086311720"><i class="bi bi-telephone-fill"></i> Call Now</a>
+        <a class="btn-pill btn-outline-light-pill" href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20a%20lesson."><i class="bi bi-chat-text-fill"></i> Text Us</a>
+        <a class="btn-pill btn-outline-light-pill" href="mailto:Alvesds0720@gmail.com?subject=Driving%20lesson%20booking"><i class="bi bi-envelope-fill"></i> Email</a>
+      </div>
+      <p class="hero-note">Pickup and drop-off included on regular &amp; defensive lessons &middot; Lesson hours: Monday-Friday 8 AM-6 PM, Saturday 9 AM-3 PM</p>
     </div>
   </section><!-- End Hero -->
 
@@ -74,7 +101,7 @@
 
         <div class="section-title">
           <h2>Services</h2>
-          <p>Book by call, text, or in person at (508) 631-1720.</p>
+          <p>Book by call, text, or in person at <a href="tel:+15086311720">(508) 631-1720</a>.</p>
         </div>
 
         <div class="row">
@@ -82,25 +109,29 @@
             <div class="icon"><i class="bi bi-car-front-fill"></i></div>
             <h4 class="title"><a href="#contact">Teen Driver's Education</a></h4>
             <p class="description">$660 total for 12 hours of driving lessons. Classroom classes are not offered yet.</p>
+            <a class="btn-book-text" href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20Teen%20Driver%27s%20Education.">Book by text</a>
           </div>
           <div class="col-lg-3 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
             <div class="icon"><i class="bi bi-sign-stop-lights-fill"></i></div>
             <h4 class="title"><a href="#contact">Regular Driving Lessons</a></h4>
             <p class="description">$55/hour in Brockton, $65/hour outside Brockton. Pickup and drop-off included.</p>
+            <a class="btn-book-text" href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20Regular%20Driving%20Lessons.">Book by text</a>
           </div>
           <div class="col-lg-3 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
             <div class="icon"><i class="bi bi-shield-check"></i></div>
             <h4 class="title"><a href="#contact">Defensive Driving</a></h4>
             <p class="description">$55/hour in Brockton, $65/hour outside Brockton. Pickup and drop-off included.</p>
+            <a class="btn-book-text" href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20Defensive%20Driving.">Book by text</a>
           </div>
           <div class="col-lg-3 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
             <div class="icon"><i class="bi bi-cone-striped"></i></div>
             <h4 class="title"><a href="#contact">Road Test Preparation</a></h4>
             <p class="description">$60/hour.</p>
+            <a class="btn-book-text" href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20Road%20Test%20Preparation.">Book by text</a>
           </div>
         </div>
 
-        <div class="section-title">
+        <div class="section-title" data-aos="fade-up">
           <h3>Hours</h3>
           <p>Lesson hours: Monday-Friday 8 AM-6 PM, Saturday 9 AM-3 PM.<br>Office hours: Monday-Friday 8 AM-5 PM.</p>
         </div>
@@ -165,6 +196,14 @@
       </div>
     </div>
   </footer><!-- End  Footer -->
+
+  <!-- ======= Sticky one-click bar ======= -->
+  <nav class="sticky-bar" aria-label="Quick contact">
+    <a class="sticky-call" href="tel:+15086311720"><i class="bi bi-telephone-fill"></i>Call</a>
+    <a href="sms:+15086311720?&amp;body=Hi%20Alves%20Driving%20School%2C%20I%27d%20like%20to%20book%20a%20lesson."><i class="bi bi-chat-text-fill"></i>Text</a>
+    <a href="mailto:Alvesds0720@gmail.com?subject=Driving%20lesson%20booking"><i class="bi bi-envelope-fill"></i>Email</a>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=450+Pleasant+St%2C+Ste+1%2C+Brockton%2C+MA+02301" target="_blank" rel="noopener"><i class="bi bi-geo-alt-fill"></i>Directions</a>
+  </nav>
 
   <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
